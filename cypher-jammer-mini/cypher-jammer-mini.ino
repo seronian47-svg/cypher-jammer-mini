@@ -9,7 +9,7 @@
 #include "driver/gpio.h"
 #include "esp_event_loop.h"
 #include <Adafruit_GFX.h>
-#include <Adafruit_SSD1306.h>  // Change if using different library
+#include <Adafruit_SSD1306.h>  // Change if using different librar
 #include <Adafruit_NeoPixel.h>
 #include <U8g2_for_Adafruit_GFX.h>
 // BT
